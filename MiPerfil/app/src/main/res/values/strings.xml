@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MiPerfil</string>
+
+    <!-- Bienvenida -->
+    <string name="titulo_bienvenida">Mi Perfil</string>
+    <string name="subtitulo_bienvenida">Bienvenido, registra tu información personal</string>
+    <string name="btn_iniciar">Iniciar</string>
+
+    <!-- Registro -->
+    <string name="titulo_registro">Registro de Perfil</string>
+    <string name="hint_nombres">Nombres y apellidos</string>
+    <string name="hint_correo">Correo electrónico</string>
+    <string name="hint_telefono">Número de teléfono</string>
+    <string name="hint_fecha">Fecha de nacimiento (dd/MM/yyyy)</string>
+    <string name="hint_direccion">Dirección de residencia</string>
+    <string name="btn_tomar_foto">Tomar Foto</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="permiso_camara_concedido">Permiso de cámara concedido</string>
+    <string name="permiso_camara_denegado">No se puede acceder a la cámara</string>
+    <string name="permiso_camara_requerido">Esta app necesita acceso a la cámara para tomar tu foto de perfil.</string>
+
+    <!-- Validaciones -->
+    <string name="error_campos_vacios">Todos los campos son obligatorios</string>
+    <string name="error_correo">Correo electrónico no válido</string>
+    <string name="error_telefono">Número de teléfono no válido</string>
+    <string name="error_fecha">Formato de fecha no válido (dd/MM/yyyy)</string>
+
+    <!-- Perfil guardado -->
+    <string name="titulo_perfil">Perfil Guardado</string>
+    <string name="btn_regresar_inicio">Regresar al inicio</string>
+    <string name="btn_nuevo_perfil">Nuevo perfil</string>
+
+    <string name="error_campo_obligatorio">Este campo es obligatorio</string>
+    <string name="error_nombre">El nombre no debe incluir números o signos especiales</string>
+</resources>
